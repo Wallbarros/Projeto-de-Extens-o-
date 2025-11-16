@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+  <data />
+  <androidx.coordinatorlayout.widget.CoordinatorLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent">
+
+      <TextView
+          android:id="@+id/tvStock"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:text="Carregando estoque..."
+          android:padding="12dp"
+          android:layout_marginTop="8dp"
+          android:layout_marginLeft="16dp"
+          android:layout_marginRight="16dp"/>
+
+      <Button
+          android:id="@+id/btnRefreshStock"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Atualizar Estoque"
+          android:layout_margin="16dp"
+          android:layout_gravity="top|end"/>
+
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@+id/recyclerOrders"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:layout_marginTop="72dp"
+          android:padding="8dp" />
+
+      <com.google.android.material.floatingactionbutton.FloatingActionButton
+          android:id="@+id/fabNewOrder"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="bottom|end"
+          android:layout_margin="16dp"
+          android:contentDescription="Novo pedido"
+          android:src="@android:drawable/ic_input_add"/>
+  </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

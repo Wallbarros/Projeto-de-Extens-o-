@@ -1,0 +1,2 @@
+rootProject.name = 'distribuidora_app_wallace'
+include ':app'

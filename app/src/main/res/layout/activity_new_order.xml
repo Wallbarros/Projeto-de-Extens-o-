@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+  <data/>
+  <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+      <EditText android:id="@+id/etClientName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nome do cliente"/>
+      <EditText android:id="@+id/etAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Endereço"/>
+      <AutoCompleteTextView android:id="@+id/autoProduct" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Produto"/>
+      <EditText android:id="@+id/etQuantity" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:hint="Quantidade (ex: 1)"/>
+      <Button android:id="@+id/btnSave" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Salvar Pedido"/>
+    </LinearLayout>
+  </ScrollView>
+</layout>
